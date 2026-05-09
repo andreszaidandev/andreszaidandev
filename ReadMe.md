@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey! I’m Andres — a software developer obsessed with building cool things that people actually use.<br><br>Currently developing a gym-centric social app inspired by BeReal, Duolingo, and Instagram, aimed at making workouts more engaging, social, and consistent.<br><br>I’m into full-stack development, scalable systems, and turning ideas into polished products. Let’s build something awesome 💻🔥
+Hey! I’m Andres — a software developer obsessed with building cool things that people actually use.<br><br>Currently developing a productivity app, elevating note taking, with AI to manage you day in a more productive way.<br><br>I’m into full-stack development, scalable systems, and turning ideas into polished products. Let’s build something awesome 💻🔥
 
 
 ## 🌐 Socials:
